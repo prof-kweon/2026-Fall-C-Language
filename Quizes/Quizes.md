@@ -10,14 +10,14 @@
 | Ch.01 | 6 | Which is NOT a common way to   describe an algorithm?                                              | Binary machine code                                      |
 | Ch.01 | 7 | Programs are stored in \_\_\_.                                                                     | Main memory                                              |
 | Ch.01 | 8 | Which language can a computer's   CPU execute directly?                                            | Machine language                                         |
-|  Ch.02-03| 1 | Put in order: Design -> ?   -> Compile -> Link -> Run                                              | Write Source Code                                        |
-|  Ch.02-03| 2 | What does a compiler produce   from your .c source file?                                           | An object file                                           |
-|  Ch.02-03| 3 | What kind of error is a missing   semicolon?                                                       | Compile (syntax) error                                   |
-|  Ch.02-03| 4 | Which symbol starts a   single-line comment in C?                                                  | //                                                       |
-|  Ch.02-03| 5 | Which function is used to print   output to the screen?                                            | printf()                                                 |
-|  Ch.02-03| 6 | Why does scanf("%d",   &x) need the & symbol?                                                      | It needs the memory address of x                         |
-|  Ch.02-03| 7 | Which is a VALID C variable   name?                                                                | total_2                                                  |
-|  Ch.02-03| 8 | What tool lets you write,   compile, run, and debug code in one place?                             | An IDE                                                   |
+|  Ch.2~3| 1 | Put in order: Design -> ?   -> Compile -> Link -> Run                                              | Write Source Code                                        |
+|  Ch.2~3| 2 | What does a compiler produce   from your .c source file?                                           | An object file                                           |
+|  Ch.2~3| 3 | What kind of error is a missing   semicolon?                                                       | Compile (syntax) error                                   |
+|  Ch.2~3| 4 | Which symbol starts a   single-line comment in C?                                                  | //                                                       |
+|  Ch.2~3| 5 | Which function is used to print   output to the screen?                                            | printf()                                                 |
+|  Ch.2~3| 6 | Why does scanf("%d",   &x) need the & symbol?                                                      | It needs the memory address of x                         |
+|  Ch.2~3| 7 | Which is a VALID C variable   name?                                                                | total_2                                                  |
+|  Ch.2~3| 8 | What tool lets you write,   compile, run, and debug code in one place?                             | An IDE                                                   |
 |  Ch.04  | 1 | Which operator tells you the   size (in bytes) of a data type?                                     | sizeof()                                                 |
 |  Ch.04  | 2 | Which format specifier matches a   double in scanf?                                                | %lf                                                      |
 |  Ch.04  | 3 | In C, the character 'A' is   internally stored as 65, then character 'B' is stored as which value? | 66                                                       |
@@ -50,14 +50,14 @@
 |  Ch.07  | 6 | In for(i=0; i<5; i++), which   part runs exactly ONCE?                                             | i=0 (initialization)                                     |
 |  Ch.07  | 7 | In nested loops, the inner loop   finishes...                                                      | Completely, for each pass of the   outer loop            |
 |  Ch.07  | 8 | Which loop is best when the   number of repetitions is known in advance?                           | for                                                      |
-|  Ch.08-09| 1 | What is the main benefit of   writing functions?                                                   | Reusable, organized, less   duplicated code              |
-|  Ch.08-09| 2 | In C, how many values can a   function return?                                                     | At most one                                              |
-|  Ch.08-09| 3 | C passes arguments to functions   using which method?                                              | Call by value (a copy)                                   |
-|  Ch.08-09| 4 | Where is a local variable   created?                                                               | Inside the block/function where   declared               |
-|  Ch.08-09| 5 | What is the default initial   value of a global variable?                                          | 0                                                        |
-|  Ch.08-09| 6 | Which keyword ends a function   and sends a value back to the caller? (\_\_\_\_\_)                 | return                                                   |
-|  Ch.08-09| 7 | What do we call a function that   calls itself?                                                    | Recursive function                                       |
-|  Ch.08-09| 8 | A function with no parameters   should be declared with which keyword inside ()?                   | void                                                     |
+|  Ch.8~9| 1 | What is the main benefit of   writing functions?                                                   | Reusable, organized, less   duplicated code              |
+|  Ch.8~9| 2 | In C, how many values can a   function return?                                                     | At most one                                              |
+|  Ch.8~9| 3 | C passes arguments to functions   using which method?                                              | Call by value (a copy)                                   |
+|  Ch.8~9| 4 | Where is a local variable   created?                                                               | Inside the block/function where   declared               |
+|  Ch.8~9| 5 | What is the default initial   value of a global variable?                                          | 0                                                        |
+|  Ch.8~9| 6 | Which keyword ends a function   and sends a value back to the caller? (\_\_\_\_\_)                 | return                                                   |
+|  Ch.8~9| 7 | What do we call a function that   calls itself?                                                    | Recursive function                                       |
+|  Ch.8~9| 8 | A function with no parameters   should be declared with which keyword inside ()?                   | void                                                     |
 |  Ch.10 | 1 | What is the index of the FIRST   element of an array in C?                                         | 0                                                        |
 |  Ch.10 | 2 | For int arr[5], what is the LAST   valid index?                                                    | 4                                                        |
 |  Ch.10 | 3 | What must the size of an array   be in C?                                                          | A constant                                               |
